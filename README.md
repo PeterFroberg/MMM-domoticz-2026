@@ -4,6 +4,12 @@ A Domoticz module for [MagicMirror²](https://magicmirror.builders/).
 
 This is an updated and extended version of the original MMM-domoticz module by [Mathias Arvidsson](https://github.com/M-Arvidsson/MMM-domoticz).
 
+![MMM-domoticz](https://github.com/PeterFroberg/MMM-domoticz/blob/master/mmm-domoticz.png)
+
+*Screenshot from the original MMM-domoticz project by
+[Mathias Arvidsson](https://github.com/M-Arvidsson/MMM-domoticz).
+The appearance remains unchanged in this updated version.*
+
 The updated version introduces Node.js-based communication with the Domoticz API through `node_helper.js`, improving compatibility with newer Domoticz versions, including **Domoticz 2026.4**.
 
 
