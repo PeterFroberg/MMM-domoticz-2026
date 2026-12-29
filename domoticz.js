@@ -2,7 +2,7 @@
 /*
  * MMM-domoticz
  *
- * Copyright (C) 2026 [Your Name]
+ * Copyright (C) 2026 Peter Fröberg
  *
  * Based on the original MMM-domoticz module by:
  * Mathias Arvidsson
