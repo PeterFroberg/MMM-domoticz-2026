@@ -27,5 +27,11 @@
       "url": "https://github.com/M-Arvidsson"
     }
   ],
-  "originalRepository": "https://github.com/M-Arvidsson/MMM-domoticz"
+  "originalRepository": "https://github.com/M-Arvidsson/MMM-domoticz",
+  "devDependencies": {
+    "eslint": "^9.0.0"
+  },
+  "scripts": {
+    "lint": "eslint ."
+  }
 }
