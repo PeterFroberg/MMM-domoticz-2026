@@ -50,8 +50,6 @@ The updated version introduces Node.js-based communication with the Domoticz API
    git clone https://github.com/PeterFroberg/MMM-domoticz-2026.git domoticz
    ```
 
-   Replace `YOUR-USERNAME` with the GitHub username hosting this repository.
-
 4. Make sure the following files are present:
 
    ```text
