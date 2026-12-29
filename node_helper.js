@@ -1,7 +1,7 @@
 /*
  * MMM-domoticz
  *
- * Copyright (C) 2026 [Your Name]
+ * Copyright (C) 2026 Peter Fröberg
  *
  * Based on the original MMM-domoticz module by:
  * Mathias Arvidsson
@@ -20,8 +20,8 @@
  */
  
 const NodeHelper = require("node_helper");
-const http = require("http");
-const https = require("https");
+const http = require("node:http");
+const https = require("node:https");
 
 module.exports = NodeHelper.create({
 
