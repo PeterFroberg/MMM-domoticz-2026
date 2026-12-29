@@ -4,7 +4,7 @@ A Domoticz module for [MagicMirror²](https://magicmirror.builders/).
 
 This is an updated and extended version of the original MMM-domoticz module by [Mathias Arvidsson](https://github.com/M-Arvidsson/MMM-domoticz).
 
-![MMM-domoticz](https://github.com/PeterFroberg/MMM-domoticz-2026/blob/master/mmm-domoticz.png)
+![MMM-domoticz](https://github.com/PeterFroberg/MMM-domoticz-2026/blob/main/mmm-domoticz.png)
 
 *Screenshot from the original MMM-domoticz project by
 [Mathias Arvidsson](https://github.com/M-Arvidsson/MMM-domoticz).
