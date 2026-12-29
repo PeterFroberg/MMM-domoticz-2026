@@ -83,6 +83,33 @@ The updated version introduces Node.js-based communication with the Domoticz API
 
    If your MagicMirror process uses a different PM2 name, replace `mm` with your process name.
 
+## Update
+
+If you installed MMM-domoticz by cloning this GitHub repository, you can update it using Git.
+
+1. Open a terminal on your MagicMirror device.
+2. Navigate to the module directory:
+
+   ```bash
+   cd ~/MagicMirror/modules/domoticz
+   ```
+
+3. Pull the latest version:
+
+   ```bash
+   git pull
+   ```
+
+4. Restart MagicMirror:
+
+   ```bash
+   pm2 restart mm
+   ```
+
+Your MagicMirror configuration is stored separately in `config/config.js` and will not be overwritten by this update.
+
+**Note:** If you have made local modifications to the module files, save them before updating. Git may require you to resolve conflicts.
+
 ## Configuration
 
 Open your MagicMirror `config.js` file:
