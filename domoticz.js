@@ -51,8 +51,6 @@ Module.register("domoticz", {
 
         Log.info("Starting module: " + this.name);
 
-        moment.locale(config.language);
-
         this.loaded = false;
         this.error = false;
 
@@ -77,10 +75,6 @@ Module.register("domoticz", {
 
     getStyles: function () {
         return ["font-awesome.css"];
-    },
-
-    getScripts: function () {
-        return ["moment.js"];
     },
 
     socketNotificationReceived: function (notification, payload) {
